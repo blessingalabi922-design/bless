@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Dblessed Blessing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:linear-gradient(180deg,#071226,#041020);--text:#e9f2ff;--muted:#98b4cf;--accent:linear-gradient(90deg,#ff7eb3,#7afcff);--radius:12px}
+    body{margin:0;font-family:Inter,system-ui;background:var(--bg);color:var(--text)}
+    .wrap{max-width:900px;margin:18px auto;padding:20px}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    header a{color:var(--muted);text-decoration:none}
+    h1{margin:0;font-size:28px}
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:16px}
+    .card{background:rgba(255,255,255,0.02);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 12px 30px rgba(0,0,0,0.6)}
+    form{display:flex;flex-direction:column;gap:12px}
+    input,textarea{
+      background:transparent;border:1px solid rgba(255,255,255,0.06);padding:12px;border-radius:10px;color:var(--text);
+      outline:none;font-size:14px;transition:box-shadow .18s, border-color .18s;
+    }
+    input:focus,textarea:focus{box-shadow:0 10px 30px rgba(122,252,255,0.06);border-color:rgba(122,252,255,0.18)}
+    button.send{
+      padding:12px 16px;border-radius:12px;border:none;font-weight:800;background:var(--accent);color:#021026;cursor:pointer;
+      transition:transform .12s;box-shadow:0 12px 30px rgba(122,252,255,0.08)
+    }
+    button.send:hover{transform:translateY(-6px)}
+
+    .contact-links{display:flex;flex-direction:column;gap:12px}
+    .glow-btn{
+      display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:800;
+      background:var(--accent);color:#021026;box-shadow:0 14px 40px rgba(122,252,255,0.08)
+    }
+    .note{color:var(--muted);font-size:13px;margin-top:8px}
+    footer{margin-top:18px;color:var(--muted);display:flex;justify-content:space-between}
+    @media (max-width:920px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="index.html" style="color:var(--text);font-weight:800;text-decoration:none">← Back</a>
+      <nav><a href="portfolio.html">Portfolio</a> · <a href="reviews.html">Reviews</a></nav>
+    </header>
+
+    <h1>Contact & Commissions</h1>
+    <p style="color:var(--muted);margin-top:6px">Fill out details below or use the quick links to reach me on WhatsApp, Fiverr or Email.</p>
+
+    <div class="grid">
+      <section class="card">
+        <form action="mailto:francisayomide102@gmail.com" method="post" enctype="text/plain" onsubmit="alert('This example form uses mailto. Replace with server or form backend for production.');">
+          <label style="font-weight:700">Your name</label>
+          <input type="text" name="name" placeholder="Full name" required>
+
+          <label style="font-weight:700">Email</label>
+          <input type="email" name="email" placeholder="you@example.com" required>
+
+          <label style="font-weight:700">Project brief</label>
+          <textarea name="message" rows="6" placeholder="Describe what you need (type, pages, style, NSFW? references...)" required></textarea>
+
+          <div style="display:flex;gap:10px;align-items:center;">
+            <button type="submit" class="send">Send Request</button>
+            <div class="note">Include desired deadline and budget for a faster quote.</div>
+          </div>
+        </form>
+      </section>
+
+      <aside class="card">
+        <h3 style="margin:0 0 8px 0">Quick contact</h3>
+
+        <div class="contact-links">
+          <a class="glow-btn" href="https://wa.link/mgjuok" target="_blank" rel="noopener">
+            WhatsApp — Quick chat
+          </a>
+
+          <a class="glow-btn" href="https://www.fiverr.com/s/P2oAW7L" target="_blank" rel="noopener">
+            Fiverr — Commission Packages
+          </a>
+
+        
+
+        <div class="note" style="margin-top:12px;">I respond quickly on WhatsApp and Fiverr. For custom pricing include reference images, desired page count, and whether the work is NSFW.</div>
+      </aside>
+    </div>
+
+    <footer>
+      <div>© Dblessed Blessing</div>
+      <div><a href="https://www.fiverr.com/s/P2oAW7L" target="_blank" rel="noopener">See Packages on Fiverr</a></div>
+    </footer>
+  </div>
+</body>
+</html>

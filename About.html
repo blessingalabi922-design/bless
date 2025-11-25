@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Dblessed Blessing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Montserrat:ital,wght@0,600;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: linear-gradient(180deg,#071226,#081225 40%, #071226 100%);
+      --text:#e9f2ff; --muted:#98b4cf; --accent: linear-gradient(90deg,#ff7eb3,#7afcff);
+      --radius:14px; --max-w:1000px;
+    }
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;}
+    .wrap{max-width:var(--max-w);margin:28px auto;padding:20px;}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;}
+    header a{color:var(--muted);text-decoration:none;font-weight:700;}
+    .about-card{background:rgba(255,255,255,0.02);padding:28px;border-radius:var(--radius);box-shadow:0 12px 30px rgba(0,0,0,0.6);backdrop-filter: blur(6px);animation:fadeIn .7s ease both;}
+    h1{font-family:Montserrat,Inter;font-size:28px;margin:0 0 8px;}
+    p{color:var(--muted);margin:0 0 14px 0;}
+
+    /* skills */
+    .skills{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;}
+    .skill{
+      flex:1 1 220px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);
+      animation:slideUp .6s ease both;
+    }
+    .skill h4{margin:0 0 6px;font-size:14px;color:var(--text);font-weight:700;}
+    .bar{background:rgba(255,255,255,0.03);height:12px;border-radius:999px;overflow:hidden;}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,#ff7eb3,#7afcff);transform-origin:left;transition:width .9s cubic-bezier(.18,.85,.32,1);}
+
+    /* timeline / process */
+    .process{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px;}
+    .step{background:rgba(255,255,255,0.02);padding:16px;border-radius:12px;}
+    .step h3{margin:0 0 8px;font-size:16px;color:var(--text);}
+    .step p{color:var(--muted);margin:0;}
+
+    /* fade-in for headings */
+    .fade{opacity:0;transform:translateY(10px);animation:fadeInUp .7s ease forwards;}
+    .fade.delay{animation-delay:.12s;}
+
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes slideUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+
+    footer{margin-top:34px;color:var(--muted);display:flex;justify-content:space-between;align-items:center;}
+    footer a{color:var(--muted);text-decoration:none}
+    @media (max-width:880px){.process{grid-template-columns:1fr} .skills{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="index.html" style="font-weight:800;color:var(--text);text-decoration:none">← Back</a>
+      <nav>
+        <a href="portfolio.html">Portfolio</a> &nbsp; • &nbsp;
+        <a href="reviews.html">Reviews</a> &nbsp; • &nbsp;
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <section class="about-card">
+      <h1 class="fade">About — Creative Process & Storytelling</h1>
+      <p class="fade delay">
+        I craft comics that tell strong, character-driven stories. My process blends thumbnailing, strong pose language, dynamic paneling, and color-led mood design. I handle character concept → layout → inks → flats → final colors and deliver print-ready or web-optimized pages.
+      </p>
+
+      <div class="skills">
+        <div class="skill">
+          <h4>Storytelling & Page Layout</h4>
+          <div class="bar" aria-hidden="true" style="margin-bottom:8px;"><i style="width:92%"></i></div>
+          <p style="color:var(--muted);margin:0;font-size:13px;">Pacing, camera language, panel flow and readability are priorities.</p>
+        </div>
+
+        <div class="skill">
+          <h4>Character Design</h4>
+          <div class="bar" aria-hidden="true" style="margin-bottom:8px;"><i style="width:88%"></i></div>
+          <p style="color:var(--muted);margin:0;font-size:13px;">Expressive, costumed, and varied character silhouettes.</p>
+        </div>
+
+        <div class="skill">
+          <h4>Digital Coloring & Lighting</h4>
+          <div class="bar" aria-hidden="true" style="margin-bottom:8px;"><i style="width:86%"></i></div>
+          <p style="color:var(--muted);margin:0;font-size:13px;">Mood-driven palettes and clean color separation for print/web.</p>
+        </div>
+      </div>
+
+      <div class="process" aria-hidden="false" style="margin-top:20px;">
+        <div class="step">
+          <h3>1. Brief & Concept</h3>
+          <p>I start by understanding the story, characters, and target tone. Then I produce quick thumbnails and character sketches for approval.</p>
+        </div>
+        <div class="step">
+          <h3>2. Layout → Drafts</h3>
+          <p>After thumbnails are approved I produce page layouts and roughs, ensuring readability and narrative clarity.</p>
+        </div>
+        <div class="step">
+          <h3>3. Final Art</h3>
+          <p>Inks, refined linework, flats, lighting and final color grading. Revisions are handled per the agreed terms.</p>
+        </div>
+        <div class="step">
+          <h3>4. Delivery & Revisions</h3>
+          <p>Export to required formats (PNG, JPG, PSD, PDF). Revisions and quick adjustments are available depending on the package.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:18px;color:var(--muted);font-size:14px;">
+        <strong style="color:var(--text)">Types of work I produce:</strong>
+        <ul style="margin:6px 0 0 18px;color:var(--muted)">
+          <li>Black & white comic pages</li>
+          <li>Full colored comic pages & covers</li>
+          <li>Furry art (both SFW and mature/NSFW)</li>
+          <li>Adult / NSFW comic commissions</li>
+          <li>Storyboards and concept scenes</li>
+        </ul>
+      </div>
+
+      <p style="color:var(--muted);margin-top:12px;font-size:14px;">
+        I have an active Fiverr presence with many happy clients — I pride myself on clear communication, timely delivery, and iterations until the client is satisfied.
+      </p>
+    </section>
+
+    <footer>
+      <div>© Dblessed Blessing</div>
+      <div><a href="https://www.fiverr.com/s/P2oAW7L" target="_blank" rel="noopener">Fiverr Profile</a> · <a href="mailto:francisayomide102@gmail.com">Email</a></div>
+    </footer>
+  </div>
+</body>
+</html>

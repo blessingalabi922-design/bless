@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reviews — Dblessed Blessing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:linear-gradient(180deg,#041025,#071226);--text:#e9f2ff;--muted:#98b4cf;--card:rgba(255,255,255,0.02);--accent:linear-gradient(90deg,#ff7eb3,#7afcff);}
+    body{margin:0;font-family:Inter,system-ui;background:var(--bg);color:var(--text)}
+    .wrap{max-width:1000px;margin:18px auto;padding:20px}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    header a{color:var(--muted);text-decoration:none}
+    h1{margin:0;font-size:28px;font-weight:800}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
+
+    .card{
+      background:var(--card);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);
+      box-shadow:0 12px 30px rgba(0,0,0,0.6);
+      transform:translateY(18px);opacity:0;
+      animation:slideUp .6s forwards;
+    }
+    .card:nth-child(1){animation-delay:.06s}
+    .card:nth-child(2){animation-delay:.12s}
+    .card:nth-child(3){animation-delay:.18s}
+    .card:nth-child(4){animation-delay:.24s}
+
+    .stars{color:#ffd166;margin-bottom:8px}
+    .stars span{font-size:16px}
+
+    .reviewer{display:flex;align-items:center;gap:10px;margin-top:12px}
+    .reviewer img{width:44px;height:44px;border-radius:8px;object-fit:cover}
+
+    @keyframes slideUp{to{transform:translateY(0);opacity:1}}
+    footer{margin-top:18px;color:var(--muted);display:flex;justify-content:space-between}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="index.html" style="color:var(--text);font-weight:800;text-decoration:none">← Back</a>
+      <nav><a href="portfolio.html">Portfolio</a> · <a href="contact.html">Contact</a></nav>
+    </header>
+
+    <h1>Client Reviews</h1>
+    <p style="color:var(--muted);margin-top:6px">Real feedback from clients on Fiverr and commissions — slide-up animated cards for readability.</p>
+
+    <section class="cards">
+      <article class="card">
+        <div class="stars" aria-hidden="true">
+          <span>★★★★★</span>
+        </div>
+        <p style="color:var(--muted);margin:0">"Amazing work — the pages came out better than I imagined. Fast responses and helpful revisions. Highly recommend!"</p>
+        <div class="reviewer">
+          <img src="feed.png" alt="Reviewer avatar">
+          <div>
+            <div style="font-weight:800">A. Thompson</div>
+            <div style="color:var(--muted);font-size:13px">Commission: 6-page comic</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="stars"><span>★★★★★</span></div>
+        <p style="color:var(--muted);margin:0">"Great style and attention to detail. Delivered on time and very communicative through the whole project."</p>
+        <div class="reviewer">
+          <img src="feedb.png" alt="Reviewer avatar">
+          <div><div style="font-weight:800">L. Rivera</div><div style="color:var(--muted);font-size:13px">Commission: Character set + illustration</div></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="stars"><span>★★★★★</span></div>
+        <p style="color:var(--muted);margin:0">"Superb quality — colors, composition and poses were excellent. Will order again."</p>
+        <div class="reviewer">
+          <img src="feedba.png" alt="Reviewer avatar">
+          <div><div style="font-weight:800">K. Martin</div><div style="color:var(--muted);font-size:13px">Commission: Cover art</div></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="stars"><span>★★★★★</span></div>
+        <p style="color:var(--muted);margin:0">"Friendly, patient, and professional. The final pages were crisp and had strong storytelling."</p>
+        <div class="reviewer">
+          <img src="feedback.png" alt="Reviewer avatar">
+          <div><div style="font-weight:800">S. Okafor</div><div style="color:var(--muted);font-size:13px">Commission: NSFW scene</div></div>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <div>© Dblessed Blessing</div>
+      <div><a href="https://www.fiverr.com/s/P2oAW7L" target="_blank" rel="noopener">See more on Fiverr</a></div>
+    </footer>
+  </div>
+</body>
+</html>
